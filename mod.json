@@ -1,0 +1,35 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091"
+	},
+	"version": "v1.0.0",
+	"id": "gamerskav3.physics-fps",
+	"name": "Physics FPS",
+	"developer": "gamerskav3",
+	"description": "Sets the physics rate (steps per second) to exactly the number you enter.",
+	"tags": ["utility"],
+	"settings": {
+		"physics-enabled": {
+			"name": "enabled",
+			"description": "yes = use the physics fps below, no = normal game physics.",
+			"type": "string",
+			"default": "yes",
+			"one-of": ["yes", "no"]
+		},
+		"fps-physics": {
+			"name": "fps physics",
+			"description": "Physics steps per second (numbers only). Minimum is 240.",
+			"type": "int",
+			"default": 360,
+			"min": 240,
+			"max": 100000,
+			"control": {
+				"input": true,
+				"arrows": false,
+				"slider": false
+			}
+		}
+	}
+}
